@@ -1,9 +1,9 @@
 # Presentations
 
-Slide decks by Carlos Sarmiento.
+Slide decks by Carlos Sarmiento. Each link opens the deck in your browser; use the arrow keys to move between slides.
 
 | Deck | Date | About |
 |---|---|---|
-| [Nebartva + Ilekun: Permission Infrastructure for Agents](nebartva-ilekun/nebartva-ilekun-architecture.html) | December 2026 | High-level architecture of Nebartva (grant authority) and Ilekun (MCP gateway), with an animated end-to-end request flow. |
+| [Nebartva + Ilekun: Permission Infrastructure for Agents](https://carlos-sarmiento.github.io/presentations/nebartva-ilekun/nebartva-ilekun-architecture.html) | December 2026 | High-level architecture of Nebartva (grant authority) and Ilekun (MCP gateway), with an animated end-to-end request flow. |
 
-The decks are single self-contained HTML files. Download one and open it in a browser; use the arrow keys to move between slides.
+The decks are single self-contained HTML files, so you can also download one from this repository and open it offline.
